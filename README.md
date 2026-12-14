@@ -4,8 +4,8 @@
 
 ## Установка
 
-1. Откройте раздел Releases.
-2. Скачайте файл NukeNet-Android-0.7.0.apk.
+1. Откройте [последний стабильный выпуск Nuke Net для Android](https://github.com/mrnuked/nuke-net-android-updates/releases/latest).
+2. В разделе Assets скачайте файл с окончанием `-github-release.apk`.
 3. Разрешите установку приложений из выбранного браузера или файлового менеджера.
 4. Установите APK.
 
