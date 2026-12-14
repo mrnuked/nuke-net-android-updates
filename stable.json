@@ -1,8 +1,8 @@
 {
-  "version": "0.7.2",
-  "versionCode": 709,
-  "downloadUrl": "https://github.com/mrnuked/nuke-net-android-updates/releases/download/v0.7.2/NukeNet-Android-0.7.2-github-release.apk",
-  "releaseNotesUrl": "https://github.com/mrnuked/nuke-net-android-updates/releases/tag/v0.7.2",
-  "sha256": "99709a6954fe4283b90cf9d5284e1831f94ca012bf936db56a4b0190f0f984b3",
-  "publishedAt": "2026-11-14T18:17:11Z"
+  "version": "0.7.3",
+  "versionCode": 710,
+  "downloadUrl": "https://github.com/mrnuked/nuke-net-android-updates/releases/download/v0.7.3/NukeNet-Android-0.7.3-github-release.apk",
+  "releaseNotesUrl": "https://github.com/mrnuked/nuke-net-android-updates/releases/tag/v0.7.3",
+  "sha256": "e131ec6d9447807b30bba6ae20d29fae24b560756191dad96f7b9a8f4f579123",
+  "publishedAt": "2026-12-14T14:21:55Z"
 }
